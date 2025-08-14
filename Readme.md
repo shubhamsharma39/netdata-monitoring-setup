@@ -46,13 +46,28 @@
     docker ps
     docker exec -it netdata ls /var/log/netdata
 
+## 📸 Screenshots
+  - Netdata Dashboard
+    ![Netdata Dashboard](screenshots/dashboard.png)
 
-## 🖼️ Screenshots
-    1. Netdata Dashboard
+  - CPU Usage
+    ![CPU Usage](screenshots/cpu.png)
 
-    2. CPU & Memory Usage
+  - Memory Usage
+    ![Memory Usage](screenshots/memory.png)
 
-    3. Docker Container Monitoring
+  - RAM Usage
+    ![RAM Usage](screenshots/ram.png)
+
+  - Disk Usage
+    ![Disk Usage](screenshots/disks.png)
+
+  - Pressure Metrics
+    ![Pressure Metrics](screenshots/pressure.png)
+
+  - System Overview
+    ![System Overview](screenshots/system.png)
+
 
 ## 📜 Logs & Monitoring
     Netdata generates various logs that help in debugging and monitoring the system performance.  
